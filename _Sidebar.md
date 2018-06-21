@@ -1,7 +1,9 @@
 [Home](https://github.com/stefanovazzocell/NJQ/wiki/)
 
 **Functions:**
+
 [Select an element](https://github.com/stefanovazzocell/NJQ/wiki/Selecting-elements.md)
+
 [ready(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Page-Ready.md)
 [each(fn)](https://github.com/stefanovazzocell/NJQ/wiki/For-Each.md)
 [log()](https://github.com/stefanovazzocell/NJQ/wiki/Log-all.md)
