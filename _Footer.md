@@ -1,0 +1,1 @@
+Go back to the [homepage](https://github.com/stefanovazzocell/NJQ/wiki/)
