@@ -3,26 +3,31 @@
 **Special**
 
 * [Select an element](https://github.com/stefanovazzocell/NJQ/wiki/Selecting-elements)
-* [ready(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Page-Ready)
-* [each(fn)](https://github.com/stefanovazzocell/NJQ/wiki/For-Each)
-* [log()](https://github.com/stefanovazzocell/NJQ/wiki/Log-all)
-* [first()](https://github.com/stefanovazzocell/NJQ/wiki/First-Element)
+* [ready](https://github.com/stefanovazzocell/NJQ/wiki/Page-Ready)
+* [each](https://github.com/stefanovazzocell/NJQ/wiki/For-Each)
+* [first](https://github.com/stefanovazzocell/NJQ/wiki/First-Element)
 
 **Operators**
 
-* [select()](https://github.com/stefanovazzocell/NJQ/wiki/Select-Click-Element)
-* [html(newHtml)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-inner-HTML-of-element)
-* [addClass(newClass)](https://github.com/stefanovazzocell/NJQ/wiki/Add-a-class)
-* [removeClass(oldClass)](https://github.com/stefanovazzocell/NJQ/wiki/Remove-a-class)
-* [toggleClass(className)](https://github.com/stefanovazzocell/NJQ/wiki/Toggle-a-class)
-* [style(property, newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Gets-or-Sets-style-properties)
-* [val(newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-value-of-an-element)
-* [prop(property,newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-a-property-of-an-element)
-* [event(event, callback)](https://github.com/stefanovazzocell/NJQ/wiki/Add-an-even-listener-with-a-callback)
-* [onClick(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Click-event)
+* [select](https://github.com/stefanovazzocell/NJQ/wiki/Select-Click-Element)
+* [html](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-inner-HTML-of-element)
+* [addClass](https://github.com/stefanovazzocell/NJQ/wiki/Add-a-class)
+* [removeClass](https://github.com/stefanovazzocell/NJQ/wiki/Remove-a-class)
+* [toggleClass](https://github.com/stefanovazzocell/NJQ/wiki/Toggle-a-class)
+* [style](https://github.com/stefanovazzocell/NJQ/wiki/Gets-or-Sets-style-properties)
+* [val](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-value-of-an-element)
+* [prop](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-a-property-of-an-element)
+* [event](https://github.com/stefanovazzocell/NJQ/wiki/Add-an-even-listener-with-a-callback)
+* [onClick](https://github.com/stefanovazzocell/NJQ/wiki/Click-event)
 
 **Ajax**
 
-* [post(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests)
-* [get(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests)
-* [ajax(url,method,data,onSuccess,onFail,contentType)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-Custom-Request)
+* [post](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests)
+* [get](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests)
+* [ajax](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-Custom-Request)
+
+**Utilities**
+
+* [log](https://github.com/stefanovazzocell/NJQ/wiki/Log-all)
+* [encodeDataForURI](https://github.com/stefanovazzocell/NJQ/wiki/Encode-object-for-ajax-request)
+* [isEmptyObject](https://github.com/stefanovazzocell/NJQ/wiki/Check-if-obj-empty)
