@@ -2,6 +2,8 @@ Welcome to the NJQ wiki!
 
 Here you can find a short introduction to all the functions from the NJQ library.
 
+You can download this library on [this](https://stefanovazzocell.github.io/NJQ/) page and you can run tests on [this](https://stefanovazzocell.github.io/NJQ/docs/) page.
+
 Here is a list of all the articles:
 
 **Special**
