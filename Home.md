@@ -9,7 +9,6 @@ Here is a list of all the articles:
 * [Select an element](https://github.com/stefanovazzocell/NJQ/wiki/Selecting-elements)
 * [ready(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Page-Ready)
 * [each(fn)](https://github.com/stefanovazzocell/NJQ/wiki/For-Each)
-* [log()](https://github.com/stefanovazzocell/NJQ/wiki/Log-all)
 * [first()](https://github.com/stefanovazzocell/NJQ/wiki/First-Element)
 
 **Operators**
@@ -30,3 +29,9 @@ Here is a list of all the articles:
 * [post(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests)
 * [get(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests)
 * [ajax(url,method,data,onSuccess,onFail,contentType)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-Custom-Request)
+
+**Utilities**
+
+* [log()](https://github.com/stefanovazzocell/NJQ/wiki/Log-all)
+* [encodeDataForURI(data)](https://github.com/stefanovazzocell/NJQ/wiki/Encode-object-for-ajax-request)
+* [isEmptyObject(obj)](https://github.com/stefanovazzocell/NJQ/wiki/Check-if-obj-empty)
