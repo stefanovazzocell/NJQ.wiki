@@ -24,4 +24,5 @@
 **Ajax**
 
 * [post(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests.md)
-* [get(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests.MD)
+* [get(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests.md)
+* [ajax(url,type,data,onSuccess,onFail,contentType)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-Custom-Request.md)
