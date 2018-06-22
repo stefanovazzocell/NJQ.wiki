@@ -6,26 +6,27 @@ Here is a list of all the articles:
 
 **Special**
 
-* [Select an element](https://github.com/stefanovazzocell/NJQ/wiki/Selecting-elements.md)
-* [ready(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Page-Ready.md)
-* [each(fn)](https://github.com/stefanovazzocell/NJQ/wiki/For-Each.md)
-* [log()](https://github.com/stefanovazzocell/NJQ/wiki/Log-all.md)
-* [first()](https://github.com/stefanovazzocell/NJQ/wiki/First-Element.md)
+* [Select an element](https://github.com/stefanovazzocell/NJQ/wiki/Selecting-elements)
+* [ready(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Page-Ready)
+* [each(fn)](https://github.com/stefanovazzocell/NJQ/wiki/For-Each)
+* [log()](https://github.com/stefanovazzocell/NJQ/wiki/Log-all)
+* [first()](https://github.com/stefanovazzocell/NJQ/wiki/First-Element)
 
 **Operators**
 
-* [select()](https://github.com/stefanovazzocell/NJQ/wiki/Select-Click-Element.md)
-* [html(newHtml)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-inner-HTML-of-element.md)
-* [addClass(newClass)](https://github.com/stefanovazzocell/NJQ/wiki/Add-a-class.md)
-* [removeClass(oldClass)](https://github.com/stefanovazzocell/NJQ/wiki/Remove-a-class.md)
-* [toggleClass(className)](https://github.com/stefanovazzocell/NJQ/wiki/Toggle-a-class.md)
-* [style(property, newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Gets-or-Sets-style-properties.md)
-* [val(newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-value-of-an-element.md)
-* [prop(property,newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-a-property-of-an-element.md)
-* [event(event, callback)](https://github.com/stefanovazzocell/NJQ/wiki/Add-an-even-listener-with-a-callback.md)
-* [onClick(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Click-event.md)
+* [select()](https://github.com/stefanovazzocell/NJQ/wiki/Select-Click-Element)
+* [html(newHtml)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-inner-HTML-of-element)
+* [addClass(newClass)](https://github.com/stefanovazzocell/NJQ/wiki/Add-a-class)
+* [removeClass(oldClass)](https://github.com/stefanovazzocell/NJQ/wiki/Remove-a-class)
+* [toggleClass(className)](https://github.com/stefanovazzocell/NJQ/wiki/Toggle-a-class)
+* [style(property, newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Gets-or-Sets-style-properties)
+* [val(newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-value-of-an-element)
+* [prop(property,newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-a-property-of-an-element)
+* [event(event, callback)](https://github.com/stefanovazzocell/NJQ/wiki/Add-an-even-listener-with-a-callback)
+* [onClick(callback)](https://github.com/stefanovazzocell/NJQ/wiki/Click-event)
 
 **Ajax**
 
-* [post(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests.md)
-* [get(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests.MD)
+* [post(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests)
+* [get(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests)
+* [ajax(url,type,data,onSuccess,onFail,contentType)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-Custom-Request)
