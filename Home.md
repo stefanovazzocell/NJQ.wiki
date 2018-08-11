@@ -29,9 +29,9 @@ Here is a list of all the articles:
 
 **Ajax**
 
-* [post(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests)
+* [post(url,data,onSuccess,onFail,isJson)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-POST-Requests)
 * [get(url,data,onSuccess,onFail)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-GET-Requests)
-* [ajax(url,method,data,onSuccess,onFail,contentType)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-Custom-Request)
+* [ajax(url, method, data, onSuccess, onFail, contentType, isJson)](https://github.com/stefanovazzocell/NJQ/wiki/Ajax-Custom-Request)
 
 **Utilities**
 
