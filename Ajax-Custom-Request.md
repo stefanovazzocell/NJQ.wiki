@@ -5,6 +5,7 @@ data (optional) object containing the parameters of the get request to be passed
 onSuccess(response,xhr) (optional) function called if success. Optional response is the string with the body of the returned data, and xhr is to access the original XMLHttpRequest
 onFail(xhr) (optional) function function called in case of failure. Optionally access xhr, the original XMLHttpRequest
 contentType (optional) string specifies the content type header
+isJson (optional) bool true if there is the need to encode data as json, false otherwise
 
 ```javascript
 // Make a request to a sample site to get an user's ip
