@@ -20,6 +20,7 @@ Here is a list of all the articles:
 * [addClass(newClass)](https://github.com/stefanovazzocell/NJQ/wiki/Add-a-class)
 * [removeClass(oldClass)](https://github.com/stefanovazzocell/NJQ/wiki/Remove-a-class)
 * [toggleClass(className)](https://github.com/stefanovazzocell/NJQ/wiki/Toggle-a-class)
+* [hasClass(className)](https://github.com/stefanovazzocell/NJQ/wiki/Has-a-class)
 * [style(property, newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Gets-or-Sets-style-properties)
 * [val(newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-value-of-an-element)
 * [prop(property,newValue)](https://github.com/stefanovazzocell/NJQ/wiki/Get-or-Set-a-property-of-an-element)
